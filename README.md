@@ -90,7 +90,9 @@ Encrypted backups
 Documentation
 
 - [Product Requirements Document (PRD)](docs/PRD.md) - comprehensive product spec, offline sync protocol, security/compliance, TDD strategy
-- [Research index](docs/research/README.md) - market/regulatory, clinical triage, offline sync, messaging channels (SMS/USSD/WhatsApp), naming
+- [Research index](docs/research/README.md) - market/regulatory, clinical triage, offline sync, messaging channels (SMS/USSD/WhatsApp/Telegram), naming
+- [Architecture Decision Records](docs/adr/README.md) - stack and architecture decisions with context
+- [Test Plan & Traceability](docs/TEST-PLAN.md) - every P0 requirement mapped to a test suite
 
 
 
