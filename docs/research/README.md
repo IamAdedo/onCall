@@ -11,6 +11,7 @@ re-verify prices, limits and regulations before implementation.
 | [03-offline-sync.md](03-offline-sync.md) | Offline-first architecture | Server-authoritative change-log sync over SQLite; property-based simulation tests are mandatory. |
 | [04-messaging-channels.md](04-messaging-channels.md) | SMS, USSD, WhatsApp | SMS is universal but costly; USSD needs aggregators; WhatsApp is rich but has a 24 h window, template approvals, no calls/groups via API, and PHI-privacy caveats. |
 | [05-naming.md](05-naming.md) | Project name candidates | `onCall` conflicts with an existing telehealth company. **Telafiya** is the recommended working name. |
+| [06-ecosystem-additions.md](06-ecosystem-additions.md) | Telegram, payments, EHR/FHIR, video | Telegram is a convenience channel (20 MB download cap, no E2E for bots); Paystack/Flutterwave use signed webhooks; own record core + FHIR layer, optional OpenMRS/OpenEMR adapter; LiveKit fits low-bandwidth self-hosted video. |
 
 ## Cross-cutting assumptions
 
