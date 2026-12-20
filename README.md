@@ -95,4 +95,23 @@ Documentation
 - [Test Plan & Traceability](docs/TEST-PLAN.md) - every P0 requirement mapped to a test suite
 
 
+---
+
+Development
+
+Prerequisites: Node 22+, pnpm 12+, Docker (for local services).
+
+```bash
+pnpm install                # install workspace dependencies
+docker compose up -d        # postgres, redis, minio for local development
+cp .env.example .env        # local configuration (never commit .env)
+pnpm test                   # run the test suites (TDD)
+pnpm typecheck              # TypeScript checks
+```
+
+Layout: `apps/*` (api, worker, mobile and web apps), `packages/*` (domain, contracts, db,
+sync-client, i18n, ui, testing), `docs/` (PRD, research, ADRs).
+
+
+
 
