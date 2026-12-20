@@ -1,0 +1,22 @@
+{
+  "name": "telafiya",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telemedicine platform for tropical and low-resource settings",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "turbo run test",
+    "test:unit": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "build": "turbo run build"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.0",
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
