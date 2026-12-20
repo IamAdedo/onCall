@@ -85,3 +85,12 @@ Audit logs for data access
 Encrypted backups
 
 
+---
+
+Documentation
+
+- [Product Requirements Document (PRD)](docs/PRD.md) - comprehensive product spec, offline sync protocol, security/compliance, TDD strategy
+- [Research index](docs/research/README.md) - market/regulatory, clinical triage, offline sync, messaging channels (SMS/USSD/WhatsApp), naming
+
+
+
